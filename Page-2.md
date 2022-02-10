@@ -37,4 +37,4 @@ If the implementation is easy to explain, it may be a good idea.
 Namespaces are one honking great idea -- let's do more of those!
 
 
-<a name="header-two"><h1>Header 2</h1></a>
+<a name="header-two"><h1>Заголовок</h1></a>
